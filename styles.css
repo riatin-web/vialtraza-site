@@ -37,8 +37,24 @@ p,h1{margin:0}
 
 .page{display:flex;flex-direction:column;min-height:calc(100svh - 132px)}
 
+/* ---------- selector de idioma ---------- */
+.langs{
+  display:flex;justify-content:center;gap:6px;
+  padding:clamp(16px,3vw,24px) var(--pad) 0;
+}
+.langs__link{
+  display:inline-block;line-height:1;text-decoration:none;
+  font-size:11.5px;font-weight:800;letter-spacing:.14em;
+  color:var(--muted);padding:7px 13px;border-radius:999px;
+  border:1.5px solid var(--line);
+  transition:color .15s ease,border-color .15s ease,background-color .15s ease;
+}
+.langs__link:hover{color:var(--blue);border-color:var(--blue)}
+.langs__link.is-active{color:#fff;background:var(--blue);border-color:var(--blue)}
+.langs__link:focus-visible{outline:3px solid #7EA2F0;outline-offset:3px}
+
 /* ---------- cabecera ---------- */
-.head{padding:clamp(36px,7vw,64px) var(--pad) 0;display:flex;justify-content:center}
+.head{padding:clamp(20px,4vw,40px) var(--pad) 0;display:flex;justify-content:center}
 .head__logo{width:clamp(250px,44vw,420px);height:auto}
 
 /* ---------- intro ---------- */
@@ -103,7 +119,7 @@ h1{
 /* ---------- móvil ---------- */
 @media (max-width:760px){
   .page{min-height:0}
-  .head{padding-top:clamp(30px,8vw,44px)}
+  .head{padding-top:clamp(16px,5vw,26px)}
   .head__logo{width:min(86vw,340px)}
   .strip{
     display:flex;gap:2px;height:auto;
